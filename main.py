@@ -1,4 +1,4 @@
-"""Houseplant's Complaint entry, first draft after team review.
+"""Houseplant's Complaint entry, revised after team review.
 
 The watering schedule named 'whenever guilt strikes' is the owner's
 own system, and the haunted salad is its honest result.
